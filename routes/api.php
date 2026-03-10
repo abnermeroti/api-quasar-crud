@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\TarefaController;
 use App\Http\Controllers\CategoriaController;
+use App\Http\Controllers\SubtarefaController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -27,3 +28,10 @@ Route::get('/categorias/{id}', [CategoriaController::class, 'one']);
 Route::post('/categorias', [CategoriaController::class, 'create']);
 Route::put('/categorias/{id}', [CategoriaController::class, 'update']);
 Route::delete('/categorias/{id}', [CategoriaController::class, 'delete']);
+
+Route::get('/subtarefas', [SubtarefaController::class, 'all']);
+Route::get('/subtarefas/{id}', [SubtarefaController::class, 'one']);
+Route::get('/subtarefas-da-tarefa/{id}', [SubtarefaController::class, 'subtarefasDaTarefa']);
+Route::post('/subtarefas', [SubtarefaController::class, 'create']);
+Route::put('/subtarefas/{id}', [SubtarefaController::class, 'update']);
+Route::delete('/subtarefas/{id}', [SubtarefaController::class, 'delete']);
