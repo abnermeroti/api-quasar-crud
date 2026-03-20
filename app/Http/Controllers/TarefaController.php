@@ -36,6 +36,7 @@ class TarefaController extends Controller
         $tarefa->descricao = $request->descricao;
         $tarefa->data_hora = $request->data_hora;
         $tarefa->categoria_id = $request->categoria_id;
+        $tarefa->usuario_id = $request->usuario_id;
 
         $tarefa->save();
         return response()->json([
@@ -54,6 +55,7 @@ class TarefaController extends Controller
         $tarefa->descricao = $request->descricao;
         $tarefa->data_hora = $request->data_hora;
         $tarefa->categoria_id = $request->categoria_id;
+        $tarefa->usuario_id = $request->usuario_id;
 
         $tarefa->save();
         return response()->json([

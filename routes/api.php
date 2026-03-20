@@ -3,6 +3,7 @@
 use App\Http\Controllers\TarefaController;
 use App\Http\Controllers\CategoriaController;
 use App\Http\Controllers\SubtarefaController;
+use App\Http\Controllers\UsuarioController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -35,3 +36,9 @@ Route::get('/subtarefas-da-tarefa/{id}', [SubtarefaController::class, 'subtarefa
 Route::post('/subtarefas', [SubtarefaController::class, 'create']);
 Route::put('/subtarefas/{id}', [SubtarefaController::class, 'update']);
 Route::delete('/subtarefas/{id}', [SubtarefaController::class, 'delete']);
+
+Route::get('/usuarios', [UsuarioController::class, 'all']);
+Route::get('/usuarios/{id}', [UsuarioController::class, 'one']);
+Route::post('/usuarios', [UsuarioController::class, 'create']);
+Route::put('/usuarios/{id}', [UsuarioController::class, 'update']);
+Route::delete('/usuarios/{id}', [UsuarioController::class, 'delete']);

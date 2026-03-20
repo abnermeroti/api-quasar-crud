@@ -21,7 +21,6 @@ class SubtarefaController extends Controller
         $subtarefa->tarefa_id = $request->tarefa_id;
         $subtarefa->feito = false;
 
-
         $subtarefa->save();
 
         return response()->json([
